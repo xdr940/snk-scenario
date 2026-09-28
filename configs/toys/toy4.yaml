@@ -1,0 +1,119 @@
+root: "/path/to/snk-scenario-dev"
+dump_path: "/path/to/save/toy1"
+base_ins_path: false
+
+
+start_time: "2000-01-01T00:00:00" #scenario start
+end_time: "2000-01-01T06:00:00"   # scenario end
+time_step: 100
+random_seed: 123
+
+
+multi_threading: false
+mpt_item_len: 30
+
+
+constellations:
+
+  LAYER0:
+    enable: true
+    layer_idx: 0
+    num_orbits: 18
+    num_sats_per_orbit: 18
+    phase_factor: 7
+    raan_increment: false
+    rgb: [255,155,0]
+
+
+
+    seed_satellite: #generate from seed satellite
+      altitude: 550000
+      inclination_degree: 55
+      perigee_degree: 0
+      mean_anomaly_degree: 0
+      raan: 360
+      eccentricity: 0.0000001
+
+    sat_model:
+      gltf: "/Libs/3d_models/commSat.glb"
+
+    sensor:
+      rgba: [255,155,0,50]
+      elevation: 35
+
+    ISL:
+      enable: true
+      circuit: true
+      time_steps: 10
+      motif: #[intra,inter]
+        gtemp: [ [ 0,0 ] ]
+        p1: [ [ 0,1 ],[ 1,-1 ] ] #+grid
+      iISL:
+        rgba: [255,150,0,50]
+        availability:
+          scheme: "reliable"
+      sISL:
+        rgba: [255,150,0,50]
+        availability:
+          scheme: "reliable"
+
+    GSL:
+      enable: true
+      start_time: "2000-01-01T00:00:00"
+      end_time: "2000-01-01T01:00:00"
+      rgba: [0,0,225,255]
+
+
+  LAYER1:
+    enable: true
+    layer_idx: 1
+    num_orbits: 18
+    num_sats_per_orbit: 18
+    phase_factor: 0
+    raan_increment: 10
+    rgb: [120,255,0]
+
+
+
+    seed_satellite: #generate from seed satellite
+      altitude: 1050000
+      inclination_degree: 87
+      perigee_degree: 0
+      mean_anomaly_degree: 0
+      raan: 360
+      eccentricity: 0.0000001
+
+    sat_model:
+      gltf: "/Libs/3d_models/commSat.glb"
+
+    sensor:
+      rgba: [120,255,0,50]
+      elevation: 40
+
+    ISL:
+      enable: true
+      circuit: false
+      time_steps: 10
+      motif: #[intra,inter]
+        gtemp: [ [ 0,0 ] ]
+        p1: [ [ 0,1 ],[ 1,0 ] ] #+grid
+      iISL:
+        rgba: [120,250,0,50]
+        availability:
+          scheme: "reliable"
+      sISL:
+        rgba: [120,250,0,50]
+        availability:
+          scheme: "reliable"
+
+    GSL:
+      enable: true
+      start_time: "2000-01-01T00:00:00"
+      end_time: "2000-01-01T01:00:00"
+      rgba: [0,0,225,255]
+
+
+
+
+gses:
+  path: "configs/default/gses2.json"

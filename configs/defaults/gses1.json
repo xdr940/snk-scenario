@@ -1,0 +1,18 @@
+[
+  {
+    "name": "San Francisco",
+    "id": "GS-0000",
+    "type": "Buildings",
+    "location" : [38,-122],
+    "gsl": {"layer": ["LAYER0"]}
+
+  },{
+      "name": "Shanghai",
+    "id": "GS-0001",
+    "type": "Buildings",
+    "location" : [30,122],
+     "gsl": {
+      "layer": ["LAYER0"]
+    }
+  }
+]

@@ -1,0 +1,19 @@
+ephem>=4.2.1 #scenario
+astropy>=8.0.1
+sgp4>=2.27
+pygeoif==0.7
+matplotlib==3.11.2
+codetiming==1.4.0
+torch>=2.7.1+cu118
+codetiming==1.4.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.6
+path==13.0.0
+Pillow==12.3.0
+pykdtree==1.4.3
+pymap3d==3.2.0
+scipy==1.18.1
+snklib==0.0.1
+torch==2.7.1+cu118
+tqdm==4.70.1
